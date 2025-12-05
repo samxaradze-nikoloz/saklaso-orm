@@ -1,0 +1,224 @@
+[
+  {
+    "model": "books.Author",
+    "pk": 1,
+    "fields": {
+      "name": "John Smith",
+      "age": 45
+    }
+  },
+  {
+    "model": "books.Author",
+    "pk": 2,
+    "fields": {
+      "name": "Mariam Beridze",
+      "age": 29
+    }
+  },
+  {
+    "model": "books.Author",
+    "pk": 3,
+    "fields": {
+      "name": "David Kandelaki",
+      "age": 62
+    }
+  },
+  {
+    "model": "books.Author",
+    "pk": 4,
+    "fields": {
+      "name": "Ana Tabidze",
+      "age": 34
+    }
+  },
+  {
+    "model": "books.Author",
+    "pk": 5,
+    "fields": {
+      "name": "Giorgi Kapanadze",
+      "age": 22
+    }
+  },
+
+  
+  {
+    "model": "books.Book",
+    "pk": 1,
+    "fields": {
+      "title": "Django for Beginners",
+      "price": "29.99",
+      "rating": 4.6,
+      "published": "2021-03-15",
+      "author": 1,
+      "stock": 12
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 2,
+    "fields": {
+      "title": "Advanced Django Techniques",
+      "price": "55.00",
+      "rating": 4.8,
+      "published": "2022-10-01",
+      "author": 1,
+      "stock": 5
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 3,
+    "fields": {
+      "title": "Python Basics",
+      "price": "20.50",
+      "rating": 4.2,
+      "published": "2019-06-11",
+      "author": 2,
+      "stock": 0
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 4,
+    "fields": {
+      "title": "AI Fundamentals",
+      "price": "42.00",
+      "rating": 4.7,
+      "published": "2020-09-22",
+      "author": 3,
+      "stock": 8
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 5,
+    "fields": {
+      "title": "The Art of Algorithms",
+      "price": "75.00",
+      "rating": 4.9,
+      "published": "2018-01-17",
+      "author": 3,
+      "stock": 3
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 6,
+    "fields": {
+      "title": "Learning JavaScript",
+      "price": "18.00",
+      "rating": 3.8,
+      "published": "2017-04-10",
+      "author": 2,
+      "stock": 22
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 7,
+    "fields": {
+      "title": "Machine Learning with Python",
+      "price": "48.00",
+      "rating": 4.5,
+      "published": "2021-11-03",
+      "author": 4,
+      "stock": 6
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 8,
+    "fields": {
+      "title": "Data Science 101",
+      "price": "38.50",
+      "rating": 4.3,
+      "published": "2020-02-21",
+      "author": 1,
+      "stock": 9
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 9,
+    "fields": {
+      "title": "Deep Learning Advanced",
+      "price": "90.00",
+      "rating": 4.9,
+      "published": "2023-07-10",
+      "author": 3,
+      "stock": 2
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 10,
+    "fields": {
+      "title": "Intro to Databases",
+      "price": "22.00",
+      "rating": 3.9,
+      "published": "2016-12-05",
+      "author": 5,
+      "stock": 14
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 11,
+    "fields": {
+      "title": "Django API Development",
+      "price": "33.00",
+      "rating": 4.4,
+      "published": "2021-08-14",
+      "author": 1,
+      "stock": 0
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 12,
+    "fields": {
+      "title": "Zero to Python Hero",
+      "price": "17.99",
+      "rating": null,
+      "published": "2018-05-27",
+      "author": 5,
+      "stock": 20
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 13,
+    "fields": {
+      "title": "Algorithms in Action",
+      "price": "59.00",
+      "rating": 4.1,
+      "published": "2019-09-30",
+      "author": 2,
+      "stock": 4
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 14,
+    "fields": {
+      "title": "AI for Everyone",
+      "price": "25.00",
+      "rating": 4.0,
+      "published": "2022-03-12",
+      "author": 4,
+      "stock": 16
+    }
+  },
+  {
+    "model": "books.Book",
+    "pk": 15,
+    "fields": {
+      "title": "Python Automation",
+      "price": "28.00",
+      "rating": 4.6,
+      "published": "2020-11-27",
+      "author": 2,
+      "stock": 10
+    }
+  }
+]
